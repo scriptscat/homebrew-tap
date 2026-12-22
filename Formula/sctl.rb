@@ -1,8 +1,8 @@
 class Sctl < Formula
   desc "ScriptCat local control tool: bridge daemon, MCP server and script CLI"
   homepage "https://github.com/scriptscat/sctl"
-  url "https://github.com/scriptscat/sctl/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "74eac9fa5cd13c7b6117cce012026fbee0d56ad80feb7fbd42ba16e1a5314282"
+  url "https://github.com/scriptscat/sctl/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "6de97cc516fed382bf5a3c885b33c0e5f1ff52b4f313412e6c5bc2817d7e26c6"
   license "GPL-3.0-only"
   head "https://github.com/scriptscat/sctl.git", branch: "main"
 
